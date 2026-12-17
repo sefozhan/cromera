@@ -141,31 +141,37 @@ return [
         'items' => [
             [
                 'icon'  => 'color',
+                'bg'    => 'prod_color',
                 'title' => 'RENKLİ MASTERBATCH',
                 'text'  => 'RAL, Pantone ve fiziksel numuneye göre eşleştirilen organik ve inorganik pigment kombinasyonları; ısı ve ışık haslığı proses koşullarına göre seçilir.',
             ],
             [
                 'icon'  => 'white',
+                'bg'    => 'prod_white',
                 'title' => 'BEYAZ MASTERBATCH',
                 'text'  => 'Yüksek oranlı rutil TiO₂ yüklemeleriyle güçlü örtücülük; ince filmlerde jel ve nokta oluşumunu önlemeye yönelik dağılım hedefi.',
             ],
             [
                 'icon'  => 'black',
+                'bg'    => 'prod_black',
                 'title' => 'SİYAH & NIR MASTERBATCH',
                 'text'  => 'Yüksek jetness karbon siyahı serileri ve geri dönüşüm ayırma hatlarında okunabilen NIR-transparan siyah formülasyonları.',
             ],
             [
                 'icon'  => 'uv',
+                'bg'    => 'prod_uv',
                 'title' => 'UV & ANTİOKSİDAN',
                 'text'  => 'Sera filmleri, dış mekân uygulamaları ve boru hatları için HALS ve UV absorber bazlı fotostabilizatör sistemleri.',
             ],
             [
                 'icon'  => 'slip',
+                'bg'    => 'prod_slip',
                 'title' => 'SLIP, ANTI-BLOCK & PPA',
                 'text'  => 'Yüksek hızlı ambalaj hatlarında sürtünme katsayısını düşüren, film bloklaşmasını önleyen ve ekstrüzyon verimini artıran katkı paketleri.',
             ],
             [
                 'icon'  => 'engineering',
+                'bg'    => 'prod_eng',
                 'title' => 'MÜHENDİSLİK & EFEKT',
                 'text'  => 'PA6, PA66, PC, PET ve ABS için yüksek sıcaklığa dayanıklı reçeteler; sedef (mica), metalik ve antistatik çözümler.',
             ],

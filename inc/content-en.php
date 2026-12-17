@@ -127,31 +127,37 @@ return [
         'items' => [
             [
                 'icon'  => 'color',
+                'bg'    => 'prod_color',
                 'title' => 'COLOUR MASTERBATCH',
                 'text'  => 'Organic and inorganic pigment combinations matched to RAL, Pantone or a physical sample; heat and light fastness selected according to process conditions.',
             ],
             [
                 'icon'  => 'white',
+                'bg'    => 'prod_white',
                 'title' => 'WHITE MASTERBATCH',
                 'text'  => 'Strong opacity through high-loading rutile TiO₂; dispersion targets aimed at preventing gels and specks in thin films.',
             ],
             [
                 'icon'  => 'black',
+                'bg'    => 'prod_black',
                 'title' => 'BLACK & NIR MASTERBATCH',
                 'text'  => 'High-jetness carbon black series and NIR-transparent black formulations that remain detectable in recycling sorting lines.',
             ],
             [
                 'icon'  => 'uv',
+                'bg'    => 'prod_uv',
                 'title' => 'UV & ANTIOXIDANT',
                 'text'  => 'HALS and UV absorber based photostabiliser systems for greenhouse films, outdoor applications and pipe lines.',
             ],
             [
                 'icon'  => 'slip',
+                'bg'    => 'prod_slip',
                 'title' => 'SLIP, ANTI-BLOCK & PPA',
                 'text'  => 'Additive packages that lower the coefficient of friction, prevent film blocking and improve extrusion throughput on high-speed packaging lines.',
             ],
             [
                 'icon'  => 'engineering',
+                'bg'    => 'prod_eng',
                 'title' => 'ENGINEERING & EFFECT',
                 'text'  => 'High-temperature resistant formulations for PA6, PA66, PC, PET and ABS; pearlescent (mica), metallic and antistatic solutions.',
             ],

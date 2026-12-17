@@ -82,4 +82,58 @@ return [
         'landscape' => ['ratio' => [2, 1], 'widths' => [1000, 640], 'w' => 1000, 'h' => 500],
         'quality'   => 80,
     ],
+
+    /* ------------------------------------ Ürün kartı arka plan görselleri
+     * Ürünler bölümündeki kartların arkasına SİLİK olarak yerleştirilir
+     * (bkz. partials/card-product.php → 'bg' anahtarı).
+     * Kart görseli object-fit: cover ile kapladığı için oran esnektir; kareye
+     * yakın (4:3) tutmak kırpıldığında da doğal görünür.
+     * ---------------------------------------------------------------------- */
+    'prod_color' => [
+        'source'    => 'colorful-powder-explosion',
+        'base'      => 'prod-color',
+        'sizes'     => '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'landscape' => ['ratio' => [4, 3], 'widths' => [800, 480], 'w' => 800, 'h' => 600],
+        'quality'   => 72,
+    ],
+
+    'prod_white' => [
+        'source'    => 'beyaz-mb',
+        'base'      => 'prod-white',
+        'sizes'     => '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'landscape' => ['ratio' => [4, 3], 'widths' => [800, 480], 'w' => 800, 'h' => 600],
+        'quality'   => 72,
+    ],
+
+    'prod_black' => [
+        'source'    => 'blackpigment',
+        'base'      => 'prod-black',
+        'sizes'     => '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'landscape' => ['ratio' => [4, 3], 'widths' => [800, 480], 'w' => 800, 'h' => 600],
+        'quality'   => 72,
+    ],
+
+    'prod_uv' => [
+        'source'    => 'additive-mb',
+        'base'      => 'prod-uv',
+        'sizes'     => '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'landscape' => ['ratio' => [4, 3], 'widths' => [800, 480], 'w' => 800, 'h' => 600],
+        'quality'   => 72,
+    ],
+
+    'prod_slip' => [
+        'source'    => 'additive-mb-2',
+        'base'      => 'prod-slip',
+        'sizes'     => '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'landscape' => ['ratio' => [4, 3], 'widths' => [800, 480], 'w' => 800, 'h' => 600],
+        'quality'   => 72,
+    ],
+
+    'prod_eng' => [
+        'source'    => 'renkli-masterbatch-3',
+        'base'      => 'prod-eng',
+        'sizes'     => '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',
+        'landscape' => ['ratio' => [4, 3], 'widths' => [800, 480], 'w' => 800, 'h' => 600],
+        'quality'   => 72,
+    ],
 ];

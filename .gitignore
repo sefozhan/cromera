@@ -22,3 +22,10 @@ php_errors.log
 # Siteye dahil DEĞİLDİR ve yayına alınırken sunucuya yüklenmemelidir
 # (web kökünde durduğu için erişilebilir olur).
 stok-resimler/
+
+# Yayın paketi ve arşivler (depoda tutulmaz — boyut yüksek, gerek yok)
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tgz

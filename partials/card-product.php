@@ -9,7 +9,11 @@ declare(strict_types=1);
  */
 ?>
 <article class="card card--product reveal">
-  <?= icon($item['icon'], 'card__icon') ?>
+  <?php /* Arka plan görseli (isteğe bağlı): içerikteki 'bg' anahtarı bir
+           inc/images.php anahtarı verirse <picture> ile silik olarak basılır. */ ?>
+  <?php if (!empty($item['bg'])): ?>
+    <span class="card__bg" aria-hidden="true"><?= picture($item['bg'], '') ?></span>
+  <?php endif; ?>
   <h3 class="card__title"><?= e($item['title']) ?></h3>
   <span class="card__rule" aria-hidden="true"></span>
   <p class="card__text"><?= e($item['text']) ?></p>
