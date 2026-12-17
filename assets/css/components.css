@@ -1,0 +1,423 @@
+/* ==========================================================================
+   components.css — yeniden kullanılabilir parçalar
+   --------------------------------------------------------------------------
+   Buton, ikon butonu, kart aileleri, form kontrolleri ve yönetim çubuğu.
+   Buradaki hiçbir sınıf belirli bir sayfa bölümüne bağlı değildir.
+   ========================================================================== */
+
+/* ==========================================================================
+   1. BUTONLAR
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: 1rem 2.25rem;
+  font-family: var(--font-display);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--track-arch);
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: background-color var(--dur-base) ease,
+              color var(--dur-base) ease,
+              border-color var(--dur-base) ease;
+}
+
+/* Hero birincil butonu: şeffaf zemin, hover'da bronz dolgu */
+.btn--ghost {
+  border-color: var(--c-line-40);
+  color: var(--c-text);
+}
+.btn--ghost:hover,
+.btn--ghost:focus-visible {
+  border-color: var(--c-bronze);
+  background-color: var(--c-bronze);
+  color: var(--c-bg);
+}
+
+/* Form gönder butonu: dolu bronz */
+.btn--solid {
+  background-color: var(--c-bronze);
+  color: var(--c-bg);
+  font-weight: 500;
+}
+.btn--solid:hover,
+.btn--solid:focus-visible { background-color: var(--c-bronze-light); }
+
+/* Bronz çerçeveli ikincil buton */
+.btn--outline {
+  border-color: var(--c-bronze-a60);
+  color: var(--c-bronze);
+}
+.btn--outline:hover,
+.btn--outline:focus-visible {
+  background-color: var(--c-bronze);
+  color: var(--c-bg);
+}
+
+/* Küçük varyant (yönetim çubuğu) */
+.btn--sm {
+  padding: .4rem .75rem;
+  font-size: var(--fs-3xs);
+  letter-spacing: .1em;
+}
+.btn[disabled] { opacity: .55; pointer-events: none; }
+
+/* ==========================================================================
+   2. İKON BUTONLARI (daire)
+   ========================================================================== */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--c-line-15);
+  border-radius: 9999px;
+  color: var(--c-muted);
+  transition: color var(--dur-base) ease, border-color var(--dur-base) ease;
+}
+.icon-btn:hover,
+.icon-btn:focus-visible { color: var(--c-bronze); border-color: var(--c-bronze); }
+.icon-btn svg { width: .875rem; height: .875rem; }
+
+/* Slider okları — biraz daha büyük */
+.slider-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--c-line-25);
+  border-radius: 9999px;
+  color: var(--c-text);
+  transition: color var(--dur-base) ease, border-color var(--dur-base) ease;
+}
+.slider-btn:hover,
+.slider-btn:focus-visible { color: var(--c-bronze); border-color: var(--c-bronze); }
+.slider-btn svg { width: 1rem; height: 1rem; }
+
+/* ==========================================================================
+   3. KARTLAR
+   ========================================================================== */
+.card {
+  position: relative;
+  background-color: var(--c-card);
+  padding: 2.25rem;
+}
+
+/* --- 3a. Ürün kartı ------------------------------------------------------- */
+.card--product {
+  border-bottom: 2px solid transparent;
+  transition: background-color .4s var(--ease-out),
+              border-color .4s var(--ease-out),
+              transform .4s var(--ease-out);
+}
+.card--product:hover {
+  background-color: var(--c-card-hover);
+  border-bottom-color: var(--c-bronze);
+  transform: translateY(-6px);
+}
+
+/* Sınıf doğrudan <svg> öğesine uygulanır (bkz. icon() yardımcısı) */
+.card__icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--c-bronze);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  letter-spacing: var(--track-h3);
+  text-transform: uppercase;
+  margin-bottom: .75rem;
+}
+
+.card__rule {
+  width: 2.5rem;
+  height: 1px;
+  margin-bottom: 1rem;
+  background-color: var(--c-bronze-a60);
+}
+
+.card__text {
+  color: var(--c-muted);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+}
+
+/* Kart numarası (01, 02, …) — hover'da bronzlaşır */
+.card__num {
+  position: absolute;
+  right: 1.75rem;
+  bottom: 1.25rem;
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, .06);
+  transition: color .4s ease;
+  pointer-events: none;
+}
+.card--product:hover .card__num { color: var(--c-bronze-a35); }
+
+/* --- 3b. Teknik özellik kartı -------------------------------------------- */
+.spec-card {
+  padding: 1.75rem;
+  border: 1px solid var(--c-line);
+  background-color: rgba(27, 27, 27, .8);
+  transition: border-color var(--dur-base) ease;
+}
+.spec-card:hover { border-color: var(--c-bronze-a60); }
+
+.spec-card__label {
+  font-family: var(--font-display);
+  font-size: var(--fs-xs);
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--c-bronze);
+  margin-bottom: .5rem;
+}
+.spec-card__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: 400;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  margin-bottom: .75rem;
+}
+.spec-card__text {
+  color: var(--c-muted);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+}
+
+/* Cihaz adı yalnızca config'de doldurulduysa görünür */
+.spec-card__equipment {
+  margin-top: .75rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--c-line-soft);
+  font-family: var(--font-display);
+  font-size: var(--fs-xs);
+  letter-spacing: .1em;
+  color: var(--c-bronze);
+}
+
+/* --- 3c. Standart / uyumluluk kartı -------------------------------------- */
+.standard-card {
+  padding: 1.75rem 1rem;
+  border: 1px solid var(--c-line);
+  text-align: center;
+  transition: border-color var(--dur-base) ease;
+}
+.standard-card:hover { border-color: var(--c-bronze); }
+
+.standard-card__code {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  letter-spacing: .2em;
+  color: var(--c-bronze);
+}
+.standard-card__note {
+  margin-top: .25rem;
+  font-size: var(--fs-2xs);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+.standard-card__link {
+  display: inline-block;
+  margin-top: .75rem;
+  font-size: var(--fs-2xs);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--c-bronze);
+  border-bottom: 1px solid var(--c-bronze-a45);
+}
+.standard-card__link:hover { border-bottom-color: var(--c-bronze); }
+
+/* --- 3d. İstatistik ------------------------------------------------------ */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--c-line);
+}
+.stat__value {
+  font-family: var(--font-display);
+  font-size: var(--fs-stat);
+  letter-spacing: .05em;
+  color: var(--c-bronze);
+}
+.stat__label {
+  margin-top: .25rem;
+  font-size: var(--fs-xs);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+
+/* --- 3e. İçerik bekleyen bölüm notu -------------------------------------- */
+/* config.php'deki diziler boşken gösterilir; gerçek veri girilince kaybolur. */
+.placeholder-note {
+  grid-column: 1 / -1;
+  padding: 2rem;
+  border: 1px dashed var(--c-line-20);
+  text-align: center;
+  color: var(--c-muted);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+}
+.placeholder-note strong { color: var(--c-bronze); font-weight: 400; }
+
+/* ==========================================================================
+   4. FORM KONTROLLERİ
+   ========================================================================== */
+.form { display: grid; gap: 1.25rem; }
+
+.form__row { display: grid; gap: 1.25rem; }
+@media (min-width: 640px) {
+  .form__row--2 { grid-template-columns: repeat(2, 1fr); }
+  .form__row--3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+.field { display: block; }
+
+.field__label {
+  display: block;
+  margin-bottom: .5rem;
+  font-family: var(--font-display);
+  font-size: var(--fs-2xs);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+.field__label .req { color: var(--c-bronze); }
+
+.field__control {
+  width: 100%;
+  padding: .75rem 1rem;
+  background-color: var(--c-field);
+  border: 1px solid var(--c-line-15);
+  color: var(--c-text);
+  font-size: var(--fs-body);
+  outline: none;
+  transition: border-color var(--dur-fast) ease;
+}
+.field__control:focus { border-color: var(--c-bronze); }
+.field__control::placeholder { color: rgba(255, 255, 255, .3); }
+
+/* Açılır liste: tarayıcı okunu kaldırıp bronz ok ekliyoruz */
+select.field__control {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b19777' stroke-width='1.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1rem;
+}
+select.field__control option {
+  background-color: var(--c-card);
+  color: var(--c-text);
+}
+
+textarea.field__control { resize: vertical; min-height: 6rem; }
+
+/* Onay kutusu (KVKK) */
+.checkbox {
+  display: flex;
+  gap: .75rem;
+  align-items: flex-start;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--c-muted);
+}
+.checkbox input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-top: .25rem;
+  accent-color: var(--c-bronze);
+}
+.checkbox a { color: var(--c-bronze); border-bottom: 1px solid var(--c-bronze-a45); }
+
+/* Bal küpü (bot tuzağı) — insan gözü görmez, botlar doldurur */
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: .5rem;
+}
+
+.form__feedback { font-size: var(--fs-sm); line-height: 1.6; }
+.form__feedback[hidden] { display: none; }
+.form__feedback--ok  { color: var(--c-bronze); }
+.form__feedback--err { color: #e8a5a5; }
+
+/* ==========================================================================
+   5. LOGO YUVASI ve YÖNETİM ÇUBUĞU
+   ========================================================================== */
+.logo-slot { display: inline-flex; align-items: center; }
+.logo-slot img { display: block; width: 100%; height: auto; object-fit: contain; }
+
+/* Yalnızca ?admin=1 iken PHP tarafından basılır — ziyaretçi asla görmez. */
+.admin-bar {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: var(--z-admin);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .625rem;
+  max-width: calc(100vw - 2rem);
+  padding: .625rem .875rem;
+  background-color: rgba(24, 24, 24, .95);
+  border: 1px solid var(--c-bronze-a45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, .6);
+  font-size: var(--fs-xs);
+}
+.admin-bar[hidden] { display: none; }
+.admin-bar__label { color: var(--c-muted); letter-spacing: .05em; }
+
+/* ==========================================================================
+   6. DİL DEĞİŞTİRİCİ
+   ========================================================================== */
+/* Artık bir buton değil, gerçek bir bağlantı: /tr/ ve /en/ ayrı sayfalar. */
+.lang-toggle {
+  margin-left: .5rem;
+  padding: .25rem .75rem;
+  border: 1px solid var(--c-line-20);
+  font-family: var(--font-display);
+  font-size: var(--fs-2xs);
+  letter-spacing: var(--track-label);
+  text-transform: uppercase;
+  color: var(--c-bronze);
+  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+}
+.lang-toggle:hover,
+.lang-toggle:focus-visible {
+  border-color: var(--c-bronze);
+  background-color: rgba(177, 151, 119, .1);
+}

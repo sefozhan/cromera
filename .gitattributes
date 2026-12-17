@@ -1,0 +1,34 @@
+# ==========================================================================
+# .gitattributes — satır sonu ve dosya tipi davranışları
+# --------------------------------------------------------------------------
+# Amaç: proje Windows, macOS ve Linux'ta aynı şekilde davransın.
+# Metin dosyaları depoda her zaman LF ile saklanır; git, çalışma klasöründe
+# işletim sistemine uygun hâle getirir.
+# ==========================================================================
+
+* text=auto
+
+# Metin dosyaları — LF ile sakla
+*.php       text eol=lf
+*.css       text eol=lf
+*.js        text eol=lf
+*.md        text eol=lf
+*.txt       text eol=lf
+*.json      text eol=lf
+*.xml       text eol=lf
+*.svg       text eol=lf
+*.htaccess  text eol=lf
+*.gitignore text eol=lf
+
+# Apache yapılandırması — dil algılamasını kapat
+.htaccess   -diff
+
+# İkili dosyalar — git bunları dönüştürmeye çalışmasın
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.webp      binary
+*.avif      binary
+*.ico       binary
+*.woff      binary
+*.woff2     binary

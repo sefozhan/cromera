@@ -1,0 +1,17 @@
+# ==========================================================================
+# robots.txt — arama motoru yönergeleri
+# --------------------------------------------------------------------------
+# Yayına aldıktan sonra aşağıdaki "Sitemap:" satırını açın ve alan adını
+# kendi adresinizle değiştirin.
+# ==========================================================================
+
+User-agent: *
+Allow: /
+
+# Form işleyicisi ve şablon parçalarının indekslenmesine gerek yok
+Disallow: /send-sample.php
+Disallow: /inc/
+Disallow: /partials/
+Disallow: /araclar/
+
+# Sitemap: https://www.cromeramb.com/sitemap.php

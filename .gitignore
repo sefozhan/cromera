@@ -1,0 +1,19 @@
+# İşletim sistemi ve düzenleyici geçici dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Önizleme sunucusu ve hata kayıtları
+*.log
+php_errors.log
+
+# Düzenleyici yedekleri
+*.bak
+*.orig
+*.rej

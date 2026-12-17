@@ -1,0 +1,118 @@
+/* ==========================================================================
+   tokens.css — CROMERA tasarım değişkenleri
+   --------------------------------------------------------------------------
+   Renk, tipografi, ölçü ve hareket değerlerinin TEK doğruluk kaynağı.
+   Bir değeri değiştirmek istediğinizde başka hiçbir dosyaya dokunmanız
+   gerekmez; tüm site otomatik olarak güncellenir.
+   ========================================================================== */
+
+:root {
+  /* --- Yüzeyler (koyu tema) --------------------------------------------- */
+  --c-bg:          #1b1b1b;                 /* sayfa zemini          */
+  --c-card:        #222222;                 /* kart zemini           */
+  --c-card-hover:  #262626;                 /* kart hover zemini     */
+  --c-sidebar:     #181818;                 /* sol dikey menü        */
+  --c-bar:         #161616;                 /* navbar (kaydırılmış) + footer */
+  --c-bar-glass:   rgba(22, 22, 22, .95);   /* yarı saydam navbar    */
+  --c-overlay:     rgba(21, 21, 21, .98);   /* mobil menü perdesi    */
+  --c-field:       #1b1b1b;                 /* form alanı zemini     */
+
+  /* --- Metin ------------------------------------------------------------ */
+  --c-text:        #ffffff;
+  --c-text-soft:   rgba(255, 255, 255, .85);
+  --c-text-faint:  rgba(255, 255, 255, .75);
+  --c-muted:       #999999;                 /* kontrast 6.05:1 → AA  */
+
+  /* --- Marka (bronz) ---------------------------------------------------- */
+  --c-bronze:       #b19777;                /* kontrast 6.20:1 → AA  */
+  --c-bronze-light: #c8b092;
+  --c-bronze-a60:   rgba(177, 151, 119, .60);
+  --c-bronze-a45:   rgba(177, 151, 119, .45);
+  --c-bronze-a35:   rgba(177, 151, 119, .35);
+  --c-bronze-a22:   rgba(177, 151, 119, .22);
+
+  /* --- Çizgiler --------------------------------------------------------- */
+  --c-line-40:     rgba(255, 255, 255, .40);
+  --c-line-25:     rgba(255, 255, 255, .25);
+  --c-line-20:     rgba(255, 255, 255, .20);
+  --c-line-15:     rgba(255, 255, 255, .15);
+  --c-line:        rgba(255, 255, 255, .10);
+  --c-line-soft:   rgba(255, 255, 255, .06);
+  --c-line-hair:   rgba(255, 255, 255, .05);
+  --c-line-deco:   rgba(255, 255, 255, .03); /* mimari çizgiler       */
+
+  /* --- Tipografi -------------------------------------------------------- */
+  --font-display: 'Oswald', 'Arial Narrow', system-ui, sans-serif;
+  --font-body:    'Didact Gothic', system-ui, -apple-system, sans-serif;
+
+  --fs-h1:   clamp(2.25rem, 4.5vw + 1rem, 4rem);      /* 36 → 64 px  */
+  --fs-h2:   clamp(1.875rem, 1.5vw + 1.3rem, 2.625rem); /* 30 → 42 px */
+  --fs-h3:   1.125rem;   /* 18px */
+  --fs-stat: clamp(1.5rem, 2vw + 1rem, 1.875rem);     /* 24 → 30 px  */
+  --fs-lead: .9375rem;   /* 15px */
+  --fs-body: .875rem;    /* 14px */
+  --fs-sm:   .8125rem;   /* 13px */
+  --fs-xs:   .75rem;     /* 12px */
+  --fs-2xs:  .6875rem;   /* 11px */
+  --fs-3xs:  .625rem;    /* 10px */
+
+  --lh-tight:   1.15;
+  --lh-heading: 1.25;
+  --lh-body:    1.9;
+
+  --track-arch:    .28em;
+  --track-nav:     .22em;
+  --track-eyebrow: .35em;
+  --track-h1:      .18em;
+  --track-h2:      .16em;
+  --track-h3:      .22em;
+  --track-label:   .20em;
+  --track-num:     .30em;
+
+  /* --- Ölçü ve yerleşim ------------------------------------------------- */
+  --sidebar-w: 180px;    /* sol menü genişliği — tek yerden yönetilir */
+  --nav-h:     76px;     /* sabit navbar yüksekliği (çapa boşluğu)    */
+  --shell-max: 72rem;    /* 1152px içerik genişliği                   */
+  --gutter:    2rem;     /* yatay boşluk (breakpoint'lerde büyür)     */
+  --section-y: 7rem;     /* bölüm dikey boşluğu                       */
+
+  /* --- Görsel işleme ---------------------------------------------------- */
+  /* Hero fotoğraflarının karartma oranı. Fotoğraflarınız koyu çıkıyorsa
+     bu değeri yükseltin (örn. .5); açık çıkıyorsa düşürün (örn. .3). */
+  --hero-brightness: .38;
+
+  /* --- Hareket ---------------------------------------------------------- */
+  --ease-out:   cubic-bezier(.165, .84, .44, 1);
+  --dur-fast:   .25s;
+  --dur-base:   .35s;
+  --dur-slow:   .5s;
+  --dur-reveal: .85s;
+  --dur-zoom:   6s;
+
+  /* --- Katman sıralaması (z-index) -------------------------------------- */
+  --z-deco:  1;
+  --z-main:  10;
+  --z-nav:   40;
+  --z-side:  50;
+  --z-modal: 60;
+  --z-admin: 70;
+}
+
+/* Yatay boşluk kırılım noktaları — eski tasarımdaki px-8 / md:px-16 / lg:px-24 */
+@media (min-width: 768px)  { :root { --gutter: 4rem; } }
+@media (min-width: 1024px) { :root { --gutter: 6rem; } }
+
+/* --------------------------------------------------------------------------
+   Hareket azaltma tercihi: kullanıcı işletim sisteminde "hareketi azalt"
+   seçtiyse tüm süreler sıfırlanır, animasyonlar devre dışı kalır.
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast:   0s;
+    --dur-base:   0s;
+    --dur-slow:   0s;
+    --dur-reveal: 0s;
+    --dur-zoom:   0s;
+  }
+  html { scroll-behavior: auto; }
+}
