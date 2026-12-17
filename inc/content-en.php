@@ -65,7 +65,7 @@ return [
             [
                 'image'     => 'hero_1',
                 'alt'       => 'Masterbatch production line',
-                'eyebrow'   => 'MIMARSINAN OIZ • KAYSERI, TÜRKİYE',
+                'eyebrow'   => 'KAYSERI, TÜRKİYE',
                 'title'     => 'INDUSTRIAL POWER & R&D',
                 'text'      => 'High-concentration colour and additive masterbatch formulations for PE, PP, ABS, PET and engineering plastics.',
                 'cta_label' => 'REQUEST A SAMPLE →',
@@ -84,7 +84,7 @@ return [
                 'image'     => 'hero_3',
                 'alt'       => 'Polymer granules and pigment dispersion',
                 'eyebrow'   => 'DISPERSION • FILTER PRESSURE VALUE',
-                'title'     => 'FLAWLESS DISPERSION IN THIN FILM',
+                'title'     => 'FLAWLESS DISPERSION EVEN IN THIN FILM',
                 'text'      => 'Pigment dispersion and low filter pressure values optimised for thin film, fibre and high-speed injection lines.',
                 'cta_label' => 'PRODUCT PORTFOLIO →',
                 'cta_href'  => '#products',
@@ -98,7 +98,7 @@ return [
         'title'   => ['CROMERA', 'MASTERBATCH'],
 
         'paragraphs' => [
-            'At our facility in the Kayseri Mimarsinan Organized Industrial Zone, we manufacture colour masterbatches, white and black concentrates, and functional polymer additive systems for the plastics industry.',
+            'At our facility in Kayseri, we manufacture colour masterbatches, white and black concentrates, and functional polymer additive systems for the plastics industry.',
             'Every formulation is developed around the customer\'s polymer, process and end-use conditions. From pigment selection to carrier resin, all components are chosen with regard to heat stability, dispersion quality and colour fastness.',
         ],
 
@@ -202,7 +202,7 @@ return [
      * It does NOT claim that certificates are held. */
     'quality' => [
         'eyebrow' => 'STANDARDS & COMPLIANCE',
-        'title'   => ['REGULATIONS BUYERS', 'ASK ABOUT'],
+        'title'   => ['STANDARDS & COMPLIANCE THAT OUR', 'SOLUTION PARTNERS REQUEST'],
         'intro'   => 'Below are the regulations most frequently raised in masterbatch sourcing, with what they cover. We review the requirements your product is subject to and build the formulation accordingly.',
 
         'standards' => [

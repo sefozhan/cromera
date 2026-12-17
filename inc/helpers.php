@@ -327,13 +327,13 @@ function pad2(int $number): string
     return str_pad((string) $number, 2, '0', STR_PAD_LEFT);
 }
 
-/** Telif satırı — yıl her zaman günceldir. */
+/**
+ * Telif yılı — yalnızca içinde bulunulan yılı verir (ör. "2026").
+ * Aralık gösterimi (ör. "2024–2026") İSTENMEDİĞİ için tek yıl döner.
+ */
 function copyright_years(): string
 {
-    $start = 2024; // TODO: kuruluş yılınızı yazın
-    $now = (int) date('Y');
-
-    return $start >= $now ? (string) $now : $start . '–' . $now;
+    return date('Y');
 }
 
 /** Telefon numarasını tel: bağlantısı için sadeleştirir. */

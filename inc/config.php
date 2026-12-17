@@ -59,22 +59,34 @@ return [
 
     /* ------------------------------------------------------------ İletişim */
     'contact' => [
-        'email'     => 'info@cromeramb.com',
-        'email_lab' => 'lab@cromeramb.com',
+        'email'     => 'info@cromera.com.tr',
+        'email_lab' => 'lab@cromera.com.tr',
         // TODO: Telefon numaranızı ekleyin. Boş bırakılırsa iletişim
         // bölümünde telefon satırı hiç görünmez (kırık tel: bağlantısı oluşmaz).
         'phone'     => '',                       // örn: '+90 352 000 00 00'
         'whatsapp'  => '',                       // örn: '905000000000'
-        'address'   => 'Mimarsinan Organize Sanayi Bölgesi, Melikgazi / Kayseri, Türkiye',
-        'hours'     => 'Pazartesi – Cumartesi: 08:30 – 18:30',
+        'address'   => 'Kayseri, Türkiye',
+        'hours'     => 'Pazartesi – Cumartesi: 08:00 – 18:00',
         'map_url'   => '',                       // Google Maps paylaşım bağlantısı
+    ],
+
+    /* ------------------------------------------------------- Sosyal medya
+     * Sol menüde (partials/sidebar.php) YUKARIDAN AŞAĞIYA bu sırayla gösterilir.
+     * Hesap aktif olunca 'url' alanını doldurun; boş bırakılanlar "#" (boş
+     * yönlendirme) olur — ikon görünür ama bir yere gitmez.
+     * ---------------------------------------------------------------------- */
+    'social' => [
+        ['label' => 'LinkedIn',  'icon' => 'linkedin',  'url' => ''],
+        ['label' => 'Instagram', 'icon' => 'instagram', 'url' => ''],
+        ['label' => 'WhatsApp',  'icon' => 'whatsapp',  'url' => ''],
+        ['label' => 'E-mail',    'icon' => 'envelope',  'url' => ''],
     ],
 
     /* ------------------------------------------------- Numune talep formu */
     'form' => [
         // Formun gönderileceği adres. Alan adınızla uyumlu olmalı, aksi halde
         // paylaşımlı sunucularda spam filtresine takılır.
-        'recipient'      => 'info@cromeramb.com',
+        'recipient'      => 'info@cromera.com.tr',
         'subject_prefix' => '[Numune Talebi]',
         // Form gönderildikten sonra gidilecek sayfa (JS yoksa kullanılır)
         'thanks_tr'      => 'tesekkur.php',

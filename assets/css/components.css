@@ -97,6 +97,13 @@
 .slider-btn:focus-visible { color: var(--c-bronze); border-color: var(--c-bronze); }
 .slider-btn svg { width: 1rem; height: 1rem; }
 
+/* --- 2b. Sosyal medya ikonları (sol menü) --------------------------------- */
+/* Marka glifleri DOLGULUdur (linkedin/instagram/whatsapp/envelope). Global
+   'svg { fill:none; stroke:currentColor }' kuralı bu sınıfla ezilir; böylece
+   ikonlar içi dolu ve belirgin görünür. */
+.icon--solid { fill: currentColor; stroke: none; }
+.sidebar__social .icon-btn svg { width: 1.0625rem; height: 1.0625rem; }
+
 /* ==========================================================================
    3. KARTLAR
    ========================================================================== */

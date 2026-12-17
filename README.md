@@ -294,7 +294,7 @@ Aşağıdaki maddeler **doğrulanmadan yayına alınmamalıdır.** Sitedeki baz�
 Bu ifadeler `inc/content-tr.php` / `content-en.php` içinde yer alıyor.
 **Gerçek değilse silin veya değiştirin:**
 
-- [ ] `about.paragraphs[0]` — "Kayseri Mimarsinan OSB'de kurulu tesisimizde … üretiyoruz"
+- [ ] `about.paragraphs[0]` — "Kayseri'de kurulu tesisimizde … üretiyoruz" (konum düzeltildi, diğer beyanları doğrulayın)
 - [ ] `technology.items[*].method` — spektrofotometrik kontrol, filtre basınç testi,
       MFI/kül/nem analizi, çift vidalı ekstrüzyon yöntemleri
 - [ ] `quality.standards` — listelenen altı düzenleme **bilgilendirme amaçlıdır**,

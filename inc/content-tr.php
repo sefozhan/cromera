@@ -71,7 +71,7 @@ return [
             [
                 'image'     => 'hero_1',
                 'alt'       => 'Masterbatch üretim hattı',
-                'eyebrow'   => 'MİMARSİNAN OSB • KAYSERİ',
+                'eyebrow'   => 'KAYSERİ',
                 'title'     => 'ENDÜSTRİYEL GÜÇ & AR-GE',
                 'text'      => 'PE, PP, ABS, PET ve mühendislik plastikleri için yüksek konsantrasyonlu renk ve katkı masterbatch formülasyonları.',
                 'cta_label' => 'NUMUNE TALEP ET →',
@@ -90,7 +90,7 @@ return [
                 'image'     => 'hero_3',
                 'alt'       => 'Polimer granül ve pigment dağılımı',
                 'eyebrow'   => 'DİSPERSİYON • FİLTRE BASINÇ DEĞERİ',
-                'title'     => 'İNCE FİLMDE KUSURSUZ DAĞILIM',
+                'title'     => 'İNCE FİLMDE BİLE KUSURSUZ DAĞILIM',
                 'text'      => 'İnce film, elyaf ve yüksek hızlı enjeksiyon hatları için optimize edilmiş pigment dağılımı ve düşük filtre basınç değerleri.',
                 'cta_label' => 'ÜRÜN PORTFÖYÜ →',
                 'cta_href'  => '#products',
@@ -105,7 +105,7 @@ return [
 
         // TODO: Bu iki paragraf firmanızın gerçek durumunu anlatmalıdır.
         'paragraphs' => [
-            "Kayseri Mimarsinan Organize Sanayi Bölgesi'nde kurulu tesisimizde plastik sanayisine yönelik renkli masterbatch, beyaz ve siyah konsantreler ile fonksiyonel polimer katkı sistemleri üretiyoruz.",
+            "Kayseri'de kurulu tesisimizde plastik sanayisine yönelik renkli masterbatch, beyaz ve siyah konsantreler ile fonksiyonel polimer katkı sistemleri üretiyoruz.",
             'Her formülasyon müşterinin polimeri, prosesi ve son kullanım koşullarına göre geliştirilir. Pigment seçiminden taşıyıcı reçineye kadar tüm bileşenler ısı stabilitesi, dağılım kalitesi ve renk haslığı gözetilerek belirlenir.',
         ],
 
@@ -223,9 +223,9 @@ return [
      * otomatik olarak indirme bağlantılarına dönüşür.
      * ===================================================================== */
     'quality' => [
-        'eyebrow' => 'STANDARTLAR & UYUMLULUK',
-        'title'   => ['ALICILARIN TALEP ETTİĞİ', 'DÜZENLEMELER'],
-        'intro'   => 'Masterbatch tedarikinde alıcıların en sık sorduğu düzenlemeler ve kapsamları aşağıdadır. Ürününüzün tabi olduğu gereklilikleri birlikte değerlendirip uygun reçeteyi kurgularız.',
+        'eyebrow' => 'STANDARTLAR & UYUMLULUKLAR',
+        'title'   => ['ÇÖZÜM ORTAKLARIMIZIN TALEP ETTİĞİ', 'STANDARTLAR VE UYUMLULUKLAR'],
+        'intro'   => 'Masterbatch tedarikinde çözüm ortaklarımızın en sık sorduğu düzenlemeler ve kapsamları aşağıdadır. Ürününüzün tabi olduğu gereklilikleri birlikte değerlendirip uygun reçeteyi kurgularız.',
 
         'standards' => [
             ['code' => 'ISO 9001',    'note' => 'Kalite Yönetimi'],

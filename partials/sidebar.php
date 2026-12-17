@@ -30,22 +30,16 @@ $logoH   = (int) config('brand.logo_height');
     <span><?= e((string) config('company.sector')) ?></span>
   </div>
 
-  <div class="sidebar__actions">
-    <a class="icon-btn" href="#contact"
-       title="<?= e($c['sidebar']['sample']) ?>" aria-label="<?= e($c['sidebar']['sample']) ?>">
-      <?= icon('file') ?>
-    </a>
-    <a class="icon-btn" href="#technology"
-       title="<?= e($c['sidebar']['lab']) ?>" aria-label="<?= e($c['sidebar']['lab']) ?>">
-      <?= icon('target') ?>
-    </a>
-    <a class="icon-btn" href="#quality"
-       title="<?= e($c['sidebar']['certs']) ?>" aria-label="<?= e($c['sidebar']['certs']) ?>">
-      <?= icon('check') ?>
-    </a>
-    <a class="icon-btn" href="mailto:<?= e((string) config('contact.email')) ?>"
-       title="<?= e((string) config('contact.email')) ?>" aria-label="<?= e($c['sidebar']['mail']) ?>">
-      <?= icon('mail') ?>
-    </a>
+  <?php /* Sosyal medya — hesaplar aktif olunca config.php 'social' içindeki
+           url'leri doldurun. url boşsa "#" (boş yönlendirme) olur.
+           Sıra yukarıdan aşağıyadır (bkz. inc/config.php → social). */ ?>
+  <div class="sidebar__social">
+    <?php foreach ((array) config('social') as $social): ?>
+      <?php $socialHref = trim((string) ($social['url'] ?? '')) !== '' ? (string) $social['url'] : '#'; ?>
+      <a class="icon-btn" href="<?= e($socialHref) ?>"
+         title="<?= e($social['label']) ?>" aria-label="<?= e($social['label']) ?>">
+        <?= icon((string) $social['icon'], 'icon--solid') ?>
+      </a>
+    <?php endforeach; ?>
   </div>
 </aside>

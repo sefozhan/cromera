@@ -75,8 +75,8 @@
   transform: rotate(180deg);
 }
 
-/* Hızlı erişim ikonları */
-.sidebar__actions {
+/* Sosyal medya ikonları (yukarıdan aşağıya) */
+.sidebar__social {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -110,10 +110,8 @@
   border-bottom-color: var(--c-line-soft);
 }
 
-/* Mobil logo (lg altında) */
-.topbar__logo { display: flex; align-items: center; }
-.topbar__logo img { max-height: 54px; width: 140px; object-fit: contain; }
-@media (min-width: 1024px) { .topbar__logo { display: none; } }
+/* NOT: Üst bar logosu KALDIRILDI (sol menüde ve footer'da zaten var).
+   Üst bar artık yalnızca menüyü ve (mobilde) hamburger butonunu içerir. */
 
 .topbar__nav {
   display: none;
@@ -147,8 +145,10 @@
 .nav-link:hover::after,
 .nav-link[aria-current="page"]::after { width: 100%; }
 
-/* Hamburger butonu (md altında) */
-.topbar__burger { display: block; padding: .5rem; }
+/* Hamburger butonu (md altında).
+   Logo kaldırıldığı için mobilde SAĞDA kalması adına margin-left:auto ile
+   itilir (aksi hâlde justify-content nedeniyle sola kayardı). */
+.topbar__burger { display: block; padding: .5rem; margin-left: auto; }
 @media (min-width: 768px) { .topbar__burger { display: none; } }
 .topbar__burger svg { width: 1.5rem; height: 1.5rem; }
 

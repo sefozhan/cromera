@@ -14,4 +14,4 @@ Disallow: /inc/
 Disallow: /partials/
 Disallow: /araclar/
 
-# Sitemap: https://www.cromeramb.com/sitemap.php
+# Sitemap: https://www.cromera.com.tr/sitemap.php
