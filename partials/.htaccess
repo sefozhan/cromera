@@ -1,0 +1,11 @@
+# Şablon parçaları doğrudan çağrılmamalı; yalnızca PHP "include" eder.
+# Klasör içine konulduğu için site bir alt klasörde çalışsa da kural geçerlidir.
+
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

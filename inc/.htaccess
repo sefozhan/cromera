@@ -1,0 +1,12 @@
+# Bu klasör yalnızca PHP tarafından "include" edilir; tarayıcıdan erişilemez.
+# Klasör içine konulduğu için site ister alan adının kökünde ister bir alt
+# klasörde çalışsın, kural her koşulda geçerlidir.
+
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

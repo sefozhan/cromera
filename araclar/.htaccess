@@ -1,0 +1,12 @@
+# Geliştirme araçları ve kaynak dosyalar web'den erişilemez olmalı.
+# Buradaki logo-kaynak.png 4 MB'tır; herkesin indirebileceği bir adreste
+# durmasının anlamı yok.
+
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

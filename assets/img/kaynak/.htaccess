@@ -1,0 +1,13 @@
+# İşlenmemiş kaynak fotoğraflar — web'den erişilemez olmalı.
+# Buradaki dosyalar 2-3 MB'tır ve siteye doğrudan girmez; yalnızca
+# araclar/gorsel-isle.php tarafından okunur. Ziyaretçiye servis edilmesinin
+# ne gereği ne yararı var.
+
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>
