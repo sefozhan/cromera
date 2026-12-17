@@ -36,6 +36,19 @@ body.is-locked { overflow: hidden; }
 img, svg, video { display: block; max-width: 100%; }
 img { height: auto; }
 
+/* --- Satır içi SVG ikonları (inc/icons.php çıktısı) ----------------------- */
+/* Tüm ikonlar 24×24 kutuda ve ÇİZGİ (stroke) tabanlıdır; rengini bulundukları
+   metinden alır (currentColor). Bu kural olmadan tarayıcı varsayılan olarak
+   SİYAH DOLGU uygular; ikonlar koyu zeminde (sol menü, slayt okları, hamburger)
+   tamamen görünmez olur. Rengi her bileşen kendi `color` değeriyle belirler. */
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 input, select, textarea { font: inherit; color: inherit; }

@@ -17,3 +17,8 @@ php_errors.log
 *.bak
 *.orig
 *.rej
+
+# Çalışma klasörü — kaynak görsel seçkisi.
+# Siteye dahil DEĞİLDİR ve yayına alınırken sunucuya yüklenmemelidir
+# (web kökünde durduğu için erişilebilir olur).
+stok-resimler/

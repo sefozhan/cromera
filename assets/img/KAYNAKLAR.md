@@ -22,8 +22,8 @@ Kendi fotoğraflarınızla değiştirmek için:
 | Kaynak dosya | Kullanım yeri | Kaynak | Lisans |
 |---|---|---|---|
 | `hero-01.jpg` | Hero 1. slayt | Unsplash | Unsplash License |
-| `hero-02.jpg` | Hero 2. slayt | Unsplash | Unsplash License |
-| `hero-03.jpg` | Hero 3. slayt | Unsplash | Unsplash License |
+| `hero-02.png` (spektro) | Hero 2. slayt | Proje sağladı | ⚠️ kaynak/lisans doğrulanmalı |
+| `hero-03.jpg` (granul) | Hero 3. slayt | Proje sağladı | ⚠️ kaynak/lisans doğrulanmalı |
 | `about.jpg` | Hakkımızda | Unsplash | Unsplash License |
 
 **Unsplash License özeti:** Ticari ve ticari olmayan projelerde ücretsiz
